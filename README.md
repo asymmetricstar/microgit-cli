@@ -12,10 +12,6 @@ usual `git` commands: one `login` is enough for `clone`, `commit`, `push` and
 npm install -g microgit-cli
 ```
 
-## Install & Usage Video
-https://youtu.be/uw2jVIkdNSA
-
-
 ## Interactive shell
 Run `microgit` with no arguments (or `$ microgit shell`) to open the shell:
 
